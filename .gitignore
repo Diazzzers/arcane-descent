@@ -1,0 +1,13 @@
+
+.env
+.env.*
+!.env.example
+!.env.local.example
+node_modules/
+.next/
+.godot/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pem
+*.key
